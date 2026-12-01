@@ -21,6 +21,7 @@ A curated list of awesome [Model Context Protocol](https://modelcontextprotocol.
 - **[EVM MCP Server](https://github.com/mcpdotdirect/evm-mcp-server)** - Comprehensive blockchain services for 30+ EVM networks, supporting native tokens, ERC20, NFTs, smart contracts, transactions, and ENS resolution.
 - **[GOAT](https://github.com/goat-sdk/goat/tree/main/typescript/examples/by-framework/model-context-protocol)** - Run more than +200 onchain actions on any blockchain including Ethereum, Solana and Base.
 - **[Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit/tree/main/examples/agent-kit-mcp-server)** - This MCP server enables LLMs to interact with the Solana blockchain with help of Solana Agent Kit by SendAI, allowing for 40+ protcool actions and growing
+- **[OursMeme Perpetual DEX MCP](https://github.com/muranwirebaugh-cmyk/ours-mcp)** - Hosted 48-tool MCP (`https://devapi.ours.meme/api/mcp`) and 50-tool Binance Agentic Wallet MCP (`https://devapi.ours.meme/api/baw/mcp`) for permissionless BNB Chain perpetuals supporting 0-Fee Mode, 0.02% OI-balanced Low-Fee Mode, and 24/7 Pyth BTC, ETH, and Gold perps without exposing raw private keys.
 
 ---
 
