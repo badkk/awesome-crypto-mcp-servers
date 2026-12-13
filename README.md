@@ -25,3 +25,4 @@ A curated list of awesome [Model Context Protocol](https://modelcontextprotocol.
 ---
 
 Crafted by [Magnet Labs](https://magnetlabs.xyz) with our vibrant AI & Crypto community
+- **[Holosol x402 SuperRPC](https://github.com/staccDOTsol/holosol-iaas)** - Hosted Streamable HTTP MCP server (`https://holosol.xyz/mcp`, Official MCP Registry `xyz.holosol/superrpc`) for Solana and 13 EVM chains with 100x+ auto-chunked RPC reads, x402 v2 pay-per-call settlement, and zero API keys. Live proof: [ftl.holosol.xyz](https://ftl.holosol.xyz).
