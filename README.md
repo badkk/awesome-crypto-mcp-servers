@@ -21,6 +21,7 @@ A curated list of awesome [Model Context Protocol](https://modelcontextprotocol.
 - **[EVM MCP Server](https://github.com/mcpdotdirect/evm-mcp-server)** - Comprehensive blockchain services for 30+ EVM networks, supporting native tokens, ERC20, NFTs, smart contracts, transactions, and ENS resolution.
 - **[GOAT](https://github.com/goat-sdk/goat/tree/main/typescript/examples/by-framework/model-context-protocol)** - Run more than +200 onchain actions on any blockchain including Ethereum, Solana and Base.
 - **[Solana Agent Kit](https://github.com/sendaifun/solana-agent-kit/tree/main/examples/agent-kit-mcp-server)** - This MCP server enables LLMs to interact with the Solana blockchain with help of Solana Agent Kit by SendAI, allowing for 40+ protcool actions and growing
+- **[AgentFlow (Ink L2)](https://github.com/abujahaleth/agentflow-ink)** - ERC-4337/ERC-7579/EIP-7702 modular smart accounts, SmartSessions, SpendingLimitHook, volume-tiered DeFi execution, and live Remote MCP server (`https://agentflow-ink.vercel.app/api/mcp`) on Ink Mainnet (57073).
 
 ---
 
